@@ -1,1 +1,2 @@
-Welcome to the data-mining wiki!
+##Bienvenidos!!
+Aqui agregaré las soluciones a algunos de los entregables
