@@ -1,4 +1,6 @@
-##Solution Entregable 2 y 3
+##Solución Entregable 2 y 3
+
+Se muestra la solución de este entregable, este código lo debes de  desarrollar en la conexión de **orcl** y con el usuario **system**.
 
 
 ```sql
