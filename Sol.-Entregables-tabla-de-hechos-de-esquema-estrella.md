@@ -1,4 +1,4 @@
-##Solución Entregable 2 y 3
+##Solución Entregable Tabla de hechos y dimensiones
 
 Se muestra la solución de este entregable, este código lo debes de  desarrollar en la conexión de **orcl** y con el usuario **system**.
 
@@ -32,7 +32,7 @@ CONSTRAINT FK1_ID_FECHA FOREIGN KEY (ID_FECHA) REFERENCES FECHA(ID_FECHA),
 CONSTRAINT FK1_ID_ALMACEN FOREIGN KEY (ID_ALMACEN) REFERENCES ALMACEN(ID_ALMACEN),
 CONSTRAINT FK1_ID_CAJERO FOREIGN KEY (ID_CAJERO) REFERENCES CAJERO(ID_CAJERO));
 
---ENTREGABLE 4
+--ENTREGABLE 5
 
 INSERT INTO PRODUCTO VALUES(1,'GALLETAS MARIAS','GAMESA', 'CEREALES', 34.50 );
 INSERT INTO PRODUCTO VALUES(2,'QUESO COTTAGE','LYNCOTT', 'LACTEOS', 45.20 );
